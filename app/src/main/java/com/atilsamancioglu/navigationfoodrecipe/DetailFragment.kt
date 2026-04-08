@@ -33,6 +33,14 @@ class DetailFragment : Fragment() {
 
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
+
+        arguments?.let {
+            val food = DetailFragmentArgs.fromBundle(it).selectedFood
+            binding.imageView.setImageResource(food.image)
+            binding.textView.text = food.name
+            binding.ingredientsTextView.text = food.ingredients
+        }
+
     }
 
 

@@ -1,14 +1,39 @@
 <?xml version="1.0" encoding="utf-8"?>
-<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:tools="http://schemas.android.com/tools"
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".DetailFragment">
+    android:orientation="vertical">
 
-    <!-- TODO: Update blank fragment layout -->
+    <ImageView
+        android:layout_marginTop="50dp"
+        android:layout_gravity="center"
+        android:id="@+id/imageView"
+        android:layout_width="300dp"
+        android:layout_height="300dp">
+
+    </ImageView>
+
     <TextView
+        android:textAlignment="center"
+        android:textSize="26sp"
+        android:layout_margin="15dp"
+        android:id="@+id/textView"
         android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:text="@string/hello_blank_fragment" />
+        android:layout_height="wrap_content">
 
-</FrameLayout>
+    </TextView>
+
+    <TextView
+        android:textAlignment="center"
+        android:textSize="14sp"
+        android:maxLines="5"
+        android:layout_margin="15dp"
+        android:id="@+id/ingredientsTextView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+    </TextView>
+
+
+
+</LinearLayout>
